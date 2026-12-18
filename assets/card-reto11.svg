@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="232" viewBox="0 0 480 232">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2210"/><stop offset="1" stop-color="#0c1310"/></linearGradient>
+<style>.s{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:Consolas,'Liberation Mono',Menlo,monospace}
+.r{animation:r 12s linear infinite;transform-origin:44px 46px}@keyframes r{to{transform:rotate(360deg)}}</style></defs>
+<rect x="1" y="1" width="478" height="230" rx="16" fill="url(#g)" stroke="#f2c14e" stroke-opacity=".35"/>
+<rect x="150" y="1" width="180" height="3" rx="1.5" fill="#f2c14e" opacity=".8"/>
+<circle cx="44" cy="46" r="22" fill="#0c1310" stroke="#f2c14e" stroke-opacity=".7"/>
+<circle class="r" cx="44" cy="46" r="27" fill="none" stroke="#f2c14e" stroke-dasharray="2 6" stroke-opacity=".7"/>
+<circle cx="44" cy="46" r="9" fill="#f2c14e"/>
+<text x="80" y="44" class="s" font-size="20" font-weight="800" fill="#f2f6f3">Reto 11 · IA generativa</text>
+<text x="80" y="64" class="m" font-size="12" fill="#f2c14e">App Android · UNAL</text>
+<rect x="392" y="22" width="68" height="20" rx="10" fill="none" stroke="#7ddc8a" stroke-opacity=".7"/>
+<circle cx="404" cy="32" r="3" fill="#7ddc8a"/><text x="411" y="36" class="s" font-size="10" font-weight="700" fill="#9fe3a6">PÚBLICO</text>
+<line x1="22" y1="84" x2="458" y2="84" stroke="#ffffff" stroke-opacity=".1"/>
+<text x="24" y="110" class="s" font-size="13.5" fill="#c3cfc6">Chatbot con memoria y personalidad de</text>
+<text x="24" y="130" class="s" font-size="13.5" fill="#c3cfc6">experto en agronomía y fitopatología,</text>
+<text x="24" y="150" class="s" font-size="13.5" fill="#c3cfc6">generador de texto e imágenes con</text>
+<text x="24" y="170" class="s" font-size="13.5" fill="#c3cfc6">Gemini y el modelo libre Flux.</text>
+<rect x="24" y="190" width="66" height="24" rx="12" fill="#0c1310" stroke="#f2c14e" stroke-opacity=".55"/><text x="57.0" y="206" text-anchor="middle" class="s" font-size="12" font-weight="700" fill="#e9efe9">Kotlin</text>
+<rect x="98" y="190" width="96" height="24" rx="12" fill="#0c1310" stroke="#f2c14e" stroke-opacity=".55"/><text x="146.0" y="206" text-anchor="middle" class="s" font-size="12" font-weight="700" fill="#e9efe9">Gemini API</text>
+<rect x="202" y="190" width="51" height="24" rx="12" fill="#0c1310" stroke="#f2c14e" stroke-opacity=".55"/><text x="227.5" y="206" text-anchor="middle" class="s" font-size="12" font-weight="700" fill="#e9efe9">Flux</text>
+<rect x="261" y="190" width="73" height="24" rx="12" fill="#0c1310" stroke="#f2c14e" stroke-opacity=".55"/><text x="297.5" y="206" text-anchor="middle" class="s" font-size="12" font-weight="700" fill="#e9efe9">Android</text>
+</svg>
