@@ -8,14 +8,14 @@
 <circle class="r" cx="44" cy="46" r="27" fill="none" stroke="#c38be0" stroke-dasharray="2 6" stroke-opacity=".7"/>
 <circle cx="44" cy="46" r="9" fill="#c38be0"/>
 <text x="80" y="44" class="s" font-size="20" font-weight="800" fill="#f2f6f3">GulupaScan</text>
-<text x="80" y="64" class="m" font-size="12" fill="#c38be0">v0.3.0 · Tesis de maestría</text>
-<rect x="392" y="22" width="68" height="20" rx="10" fill="none" stroke="#7ddc8a" stroke-opacity=".7"/>
-<circle cx="404" cy="32" r="3" fill="#7ddc8a"/><text x="411" y="36" class="s" font-size="10" font-weight="700" fill="#9fe3a6">PÚBLICO</text>
+<text x="80" y="64" class="m" font-size="12" fill="#c38be0">v0.3.0 · M.Sc. thesis</text>
+<rect x="392" y="22" width="60" height="20" rx="10" fill="none" stroke="#7ddc8a" stroke-opacity=".7"/>
+<circle cx="404" cy="32" r="3" fill="#7ddc8a"/><text x="411" y="36" class="s" font-size="10" font-weight="700" fill="#9fe3a6">PUBLIC</text>
 <line x1="22" y1="84" x2="458" y2="84" stroke="#ffffff" stroke-opacity=".1"/>
-<text x="24" y="110" class="s" font-size="13.5" fill="#c3cfc6">Diagnóstico de daños epidérmicos en gulupa</text>
-<text x="24" y="130" class="s" font-size="13.5" fill="#c3cfc6">(sarna, antracnosis, bacteriosis) con dos</text>
-<text x="24" y="150" class="s" font-size="13.5" fill="#c3cfc6">modelos YOLO26n-seg en ONNX INT8. Calcula</text>
-<text x="24" y="170" class="s" font-size="13.5" fill="#c3cfc6">severidad y genera PDF, 100 % offline.</text>
+<text x="24" y="110" class="s" font-size="13.5" fill="#c3cfc6">Diagnoses epidermal damage in purple passion</text>
+<text x="24" y="130" class="s" font-size="13.5" fill="#c3cfc6">fruit (scab, anthracnose, bacterial spot) with</text>
+<text x="24" y="150" class="s" font-size="13.5" fill="#c3cfc6">two-stage YOLO26n-seg ONNX INT8 models.</text>
+<text x="24" y="170" class="s" font-size="13.5" fill="#c3cfc6">Severity scoring + PDF reports, 100 % offline.</text>
 <rect x="24" y="190" width="66" height="24" rx="12" fill="#0c1310" stroke="#c38be0" stroke-opacity=".55"/><text x="57.0" y="206" text-anchor="middle" class="s" font-size="12" font-weight="700" fill="#e9efe9">Kotlin</text>
 <rect x="98" y="190" width="73" height="24" rx="12" fill="#0c1310" stroke="#c38be0" stroke-opacity=".55"/><text x="134.5" y="206" text-anchor="middle" class="s" font-size="12" font-weight="700" fill="#e9efe9">SwiftUI</text>
 <rect x="179" y="190" width="51" height="24" rx="12" fill="#0c1310" stroke="#c38be0" stroke-opacity=".55"/><text x="204.5" y="206" text-anchor="middle" class="s" font-size="12" font-weight="700" fill="#e9efe9">ONNX</text>
