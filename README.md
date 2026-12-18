@@ -12,8 +12,9 @@
 <!--
 <a href="https://www.linkedin.com/in/TU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:TU-CORREO"><img src="https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"></a>
-<a href="https://orcid.org/TU-ORCID"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
 -->
+<a href="https://orcid.org/0009-0000-2089-9381"><img src="https://img.shields.io/badge/ORCID-0009--0000--2089--9381-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
+<a href="https://github.com/LCastillo9806/GulupaScan"><img src="https://img.shields.io/badge/GulupaScan-5D2741?style=for-the-badge&logo=android&logoColor=white" alt="GulupaScan"></a>
 <a href="https://github.com/LCastillo9806?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios"></a>
 <a href="https://unal.edu.co"><img src="https://img.shields.io/badge/UNAL-Fitopatolog%C3%ADa-1F5A2D?style=for-the-badge" alt="UNAL"></a>
 <img src="https://img.shields.io/badge/Bogot%C3%A1%2C_Colombia-2B1834?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bogotá, Colombia">
