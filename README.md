@@ -8,7 +8,7 @@
 
 <br>
 
-<a href="https://www.linkedin.com/in/luiscastillo"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/luis-alberto-castillo-sanabria-226aab1b5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:alcastillosa@unal.edu.co"><img src="https://img.shields.io/badge/UNAL_Email-1F5A2D?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
 <a href="https://orcid.org/0009-0000-2089-9381"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
 <a href="https://rpubs.com/lcastillo21_"><img src="https://img.shields.io/badge/RPubs-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="RPubs"></a>
