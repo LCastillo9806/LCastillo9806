@@ -1,10 +1,10 @@
 <img src="assets/banner.svg" width="100%" alt="Luis Alberto Castillo Sanabria · Agronomic Engineer · M.Sc. Candidate in Plant Pathology, Universidad Nacional de Colombia">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/luis-alberto-castillo-sanabria-226aab1b5/"><img src="https://img.shields.io/badge/LinkedIn-Luis_Castillo-6B2D5C?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:alcastillosa@unal.edu.co"><img src="https://img.shields.io/badge/Email-alcastillosa%40unal.edu.co-C2562B?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
-  <a href="https://orcid.org/0009-0000-2089-9381"><img src="https://img.shields.io/badge/ORCID-0009--0000--2089--9381-5E7A2E?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"></a>
-  <a href="https://rpubs.com/lcastillo21_"><img src="https://img.shields.io/badge/RPubs-lcastillo21__-D49A2A?style=flat-square&logo=r&logoColor=white" alt="RPubs"></a>
+  <a href="https://www.linkedin.com/in/luis-alberto-castillo-sanabria-226aab1b5/"><img src="https://img.shields.io/badge/LinkedIn-Luis_Castillo-0E7490?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:alcastillosa@unal.edu.co"><img src="https://img.shields.io/badge/Email-alcastillosa%40unal.edu.co-BE185D?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
+  <a href="https://orcid.org/0009-0000-2089-9381"><img src="https://img.shields.io/badge/ORCID-0009--0000--2089--9381-4D7C0F?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"></a>
+  <a href="https://rpubs.com/lcastillo21_"><img src="https://img.shields.io/badge/RPubs-lcastillo21__-6D28D9?style=flat-square&logo=r&logoColor=white" alt="RPubs"></a>
 </p>
 
 ## About
@@ -89,4 +89,4 @@ Most of my data science work comes from the **[Diploma in Machine Learning & Dat
 - **Diploma in Machine Learning & Data Science** · Universidad Nacional de Colombia · 2023
 - *Spatial Analysis and Modelling of Environmental Data using R and Google Earth Engine* · QGIS Applied to Agriculture (2025)
 
-<p align="center"><sub>🌿 Field notes, turned into data.</sub></p>
+<p align="center"><sub>🌿 Field samples, turned into data.</sub></p>
