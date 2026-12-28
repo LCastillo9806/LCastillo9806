@@ -18,42 +18,42 @@
 
 <rect x="0" y="0" width="8" height="430" fill="#FF4FA3"/>
 <text x="48" y="58" class="mono" font-size="13" letter-spacing="3" fill="#FF4FA3">THESIS // M.SC. PLANT PATHOLOGY · UNAL</text>
-<text x="48" y="104" class="sans" font-size="40" font-weight="800" fill="#E8EEFF">GulupaScan</text>
-<text x="290" y="104" class="sans" font-size="19" fill="#8FA0C8">epidermal damage severity in purple passion fruit · on the phone · offline</text>
-<rect x="48" y="138" width="196" height="152" fill="#101836" fill-opacity=".9"/>
-<g stroke="#33E1ED" stroke-width="2" fill="none"><path d="M48 150 V138 H60"/><path d="M232 138 H244 V150"/><path d="M48 278 V290 H60"/><path d="M232 290 H244 V278"/></g>
-<text x="62" y="162" class="mono" font-size="12" fill="#33E1ED">STEP 01</text>
-<rect x="126.0" y="174" width="40" height="68" rx="7" fill="none" stroke="#33E1ED" stroke-width="2"/><circle cx="146.0" cy="202" r="12" fill="#55246F" stroke="#33E1ED"/>
-<text x="146.0" y="262" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#E8EEFF">Photo</text>
-<text x="146.0" y="280" text-anchor="middle" class="mono" font-size="11" fill="#8FA0C8">Android / iOS camera</text>
-<path class="flow" d="M248 208 H272" stroke="#33E1ED" stroke-width="2.4"/><path d="M268 203 L274 208 L268 213" fill="none" stroke="#33E1ED" stroke-width="2.4"/>
-<rect x="276" y="138" width="196" height="152" fill="#101836" fill-opacity=".9"/>
-<g stroke="#8B6CFF" stroke-width="2" fill="none"><path d="M276 150 V138 H288"/><path d="M460 138 H472 V150"/><path d="M276 278 V290 H288"/><path d="M460 290 H472 V278"/></g>
-<text x="290" y="162" class="mono" font-size="12" fill="#8B6CFF">STEP 02</text>
-<circle cx="374.0" cy="208" r="27" fill="#55246F"/><circle cx="374.0" cy="208" r="34" fill="none" stroke="#8B6CFF" stroke-width="2.5" stroke-dasharray="6 4" class="pulse"/>
-<text x="374.0" y="262" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#E8EEFF">Fruit mask</text>
-<text x="374.0" y="280" text-anchor="middle" class="mono" font-size="11" fill="#8FA0C8">Model A · YOLO26n-seg</text>
-<path class="flow" d="M476 208 H500" stroke="#33E1ED" stroke-width="2.4"/><path d="M496 203 L502 208 L496 213" fill="none" stroke="#33E1ED" stroke-width="2.4"/>
-<rect x="504" y="138" width="196" height="152" fill="#101836" fill-opacity=".9"/>
-<g stroke="#FF4FA3" stroke-width="2" fill="none"><path d="M504 150 V138 H516"/><path d="M688 138 H700 V150"/><path d="M504 278 V290 H516"/><path d="M688 290 H700 V278"/></g>
-<text x="518" y="162" class="mono" font-size="12" fill="#FF4FA3">STEP 03</text>
-<circle cx="602.0" cy="208" r="28" fill="#55246F" fill-opacity=".45"/><circle cx="610.0" cy="214" r="8" fill="#FF4FA3"/><circle cx="592.0" cy="220" r="5" fill="#FF4FA3"/><rect x="600.0" y="204" width="22" height="20" fill="none" stroke="#FFB547" stroke-width="2" class="pulse"/>
-<text x="602.0" y="262" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#E8EEFF">Lesion mask</text>
-<text x="602.0" y="280" text-anchor="middle" class="mono" font-size="11" fill="#8FA0C8">Model B · YOLO26n-seg v2</text>
-<path class="flow" d="M704 208 H728" stroke="#33E1ED" stroke-width="2.4"/><path d="M724 203 L730 208 L724 213" fill="none" stroke="#33E1ED" stroke-width="2.4"/>
-<rect x="732" y="138" width="196" height="152" fill="#101836" fill-opacity=".9"/>
-<g stroke="#FFB547" stroke-width="2" fill="none"><path d="M732 150 V138 H744"/><path d="M916 138 H928 V150"/><path d="M732 278 V290 H744"/><path d="M916 290 H928 V278"/></g>
-<text x="746" y="162" class="mono" font-size="12" fill="#FFB547">STEP 04</text>
-<path d="M798.0 222 A32 32 0 0 1 862.0 222" fill="none" stroke="#2A3A6B" stroke-width="9"/><path d="M798.0 222 A32 32 0 0 1 822.0 191" fill="none" stroke="#FFB547" stroke-width="9"/><text x="830.0" y="224" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#E8EEFF">6.4%</text>
-<text x="830.0" y="262" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#E8EEFF">Severity</text>
-<text x="830.0" y="280" text-anchor="middle" class="mono" font-size="11" fill="#8FA0C8">% area · scale 1–10</text>
-<path class="flow" d="M932 208 H956" stroke="#33E1ED" stroke-width="2.4"/><path d="M952 203 L958 208 L952 213" fill="none" stroke="#33E1ED" stroke-width="2.4"/>
-<rect x="960" y="138" width="196" height="152" fill="#101836" fill-opacity=".9"/>
-<g stroke="#9BE15D" stroke-width="2" fill="none"><path d="M960 150 V138 H972"/><path d="M1144 138 H1156 V150"/><path d="M960 278 V290 H972"/><path d="M1144 290 H1156 V278"/></g>
-<text x="974" y="162" class="mono" font-size="12" fill="#9BE15D">STEP 05</text>
-<path d="M1036.0 176 h30 l14 14 v50 h-44 z" fill="none" stroke="#9BE15D" stroke-width="2"/><path d="M1066.0 176 v14 h14" fill="none" stroke="#9BE15D" stroke-width="2"/><rect x="1044.0" y="208" width="28" height="4" fill="#9BE15D"/><rect x="1044.0" y="217" width="20" height="4" fill="#8FA0C8"/>
-<text x="1058.0" y="262" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#E8EEFF">Report</text>
-<text x="1058.0" y="280" text-anchor="middle" class="mono" font-size="11" fill="#8FA0C8">grade + PDF</text>
+<text x="48" y="96" class="sans" font-size="38" font-weight="800" fill="#E8EEFF">GulupaScan</text>
+<text x="48" y="124" class="mono" font-size="13.5" fill="#8FA0C8">epidermal damage severity in purple passion fruit · on the phone · offline</text>
+<rect x="48" y="146" width="196" height="150" fill="#101836" fill-opacity=".9"/>
+<g stroke="#33E1ED" stroke-width="2" fill="none"><path d="M48 158 V146 H60"/><path d="M232 146 H244 V158"/><path d="M48 284 V296 H60"/><path d="M232 296 H244 V284"/></g>
+<text x="62" y="170" class="mono" font-size="12" fill="#33E1ED">STEP 01</text>
+<rect x="126.0" y="182" width="40" height="68" rx="7" fill="none" stroke="#33E1ED" stroke-width="2"/><circle cx="146.0" cy="210" r="12" fill="#55246F" stroke="#33E1ED"/>
+<text x="146.0" y="270" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#E8EEFF">Photo</text>
+<text x="146.0" y="288" text-anchor="middle" class="mono" font-size="11" fill="#8FA0C8">Android / iOS camera</text>
+<path class="flow" d="M248 216 H272" stroke="#33E1ED" stroke-width="2.4"/><path d="M268 211 L274 216 L268 221" fill="none" stroke="#33E1ED" stroke-width="2.4"/>
+<rect x="276" y="146" width="196" height="150" fill="#101836" fill-opacity=".9"/>
+<g stroke="#8B6CFF" stroke-width="2" fill="none"><path d="M276 158 V146 H288"/><path d="M460 146 H472 V158"/><path d="M276 284 V296 H288"/><path d="M460 296 H472 V284"/></g>
+<text x="290" y="170" class="mono" font-size="12" fill="#8B6CFF">STEP 02</text>
+<circle cx="374.0" cy="216" r="27" fill="#55246F"/><circle cx="374.0" cy="216" r="34" fill="none" stroke="#8B6CFF" stroke-width="2.5" stroke-dasharray="6 4" class="pulse"/>
+<text x="374.0" y="270" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#E8EEFF">Fruit mask</text>
+<text x="374.0" y="288" text-anchor="middle" class="mono" font-size="11" fill="#8FA0C8">Model A · YOLO26n-seg</text>
+<path class="flow" d="M476 216 H500" stroke="#33E1ED" stroke-width="2.4"/><path d="M496 211 L502 216 L496 221" fill="none" stroke="#33E1ED" stroke-width="2.4"/>
+<rect x="504" y="146" width="196" height="150" fill="#101836" fill-opacity=".9"/>
+<g stroke="#FF4FA3" stroke-width="2" fill="none"><path d="M504 158 V146 H516"/><path d="M688 146 H700 V158"/><path d="M504 284 V296 H516"/><path d="M688 296 H700 V284"/></g>
+<text x="518" y="170" class="mono" font-size="12" fill="#FF4FA3">STEP 03</text>
+<circle cx="602.0" cy="216" r="28" fill="#55246F" fill-opacity=".45"/><circle cx="610.0" cy="222" r="8" fill="#FF4FA3"/><circle cx="592.0" cy="228" r="5" fill="#FF4FA3"/><rect x="600.0" y="212" width="22" height="20" fill="none" stroke="#FFB547" stroke-width="2" class="pulse"/>
+<text x="602.0" y="270" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#E8EEFF">Lesion mask</text>
+<text x="602.0" y="288" text-anchor="middle" class="mono" font-size="11" fill="#8FA0C8">Model B · YOLO26n-seg v2</text>
+<path class="flow" d="M704 216 H728" stroke="#33E1ED" stroke-width="2.4"/><path d="M724 211 L730 216 L724 221" fill="none" stroke="#33E1ED" stroke-width="2.4"/>
+<rect x="732" y="146" width="196" height="150" fill="#101836" fill-opacity=".9"/>
+<g stroke="#FFB547" stroke-width="2" fill="none"><path d="M732 158 V146 H744"/><path d="M916 146 H928 V158"/><path d="M732 284 V296 H744"/><path d="M916 296 H928 V284"/></g>
+<text x="746" y="170" class="mono" font-size="12" fill="#FFB547">STEP 04</text>
+<path d="M798.0 230 A32 32 0 0 1 862.0 230" fill="none" stroke="#2A3A6B" stroke-width="9"/><path d="M798.0 230 A32 32 0 0 1 822.0 199" fill="none" stroke="#FFB547" stroke-width="9"/><text x="830.0" y="232" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#E8EEFF">6.4%</text>
+<text x="830.0" y="270" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#E8EEFF">Severity</text>
+<text x="830.0" y="288" text-anchor="middle" class="mono" font-size="11" fill="#8FA0C8">% area · scale 1–10</text>
+<path class="flow" d="M932 216 H956" stroke="#33E1ED" stroke-width="2.4"/><path d="M952 211 L958 216 L952 221" fill="none" stroke="#33E1ED" stroke-width="2.4"/>
+<rect x="960" y="146" width="196" height="150" fill="#101836" fill-opacity=".9"/>
+<g stroke="#9BE15D" stroke-width="2" fill="none"><path d="M960 158 V146 H972"/><path d="M1144 146 H1156 V158"/><path d="M960 284 V296 H972"/><path d="M1144 296 H1156 V284"/></g>
+<text x="974" y="170" class="mono" font-size="12" fill="#9BE15D">STEP 05</text>
+<path d="M1036.0 184 h30 l14 14 v50 h-44 z" fill="none" stroke="#9BE15D" stroke-width="2"/><path d="M1066.0 184 v14 h14" fill="none" stroke="#9BE15D" stroke-width="2"/><rect x="1044.0" y="216" width="28" height="4" fill="#9BE15D"/><rect x="1044.0" y="225" width="20" height="4" fill="#8FA0C8"/>
+<text x="1058.0" y="270" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#E8EEFF">Report</text>
+<text x="1058.0" y="288" text-anchor="middle" class="mono" font-size="11" fill="#8FA0C8">grade + PDF</text>
 <rect x="48" y="318" width="3" height="52" fill="#33E1ED"/>
 <text x="64" y="344" class="mono" font-size="25" font-weight="700" fill="#33E1ED">883</text>
 <text x="64" y="366" class="sans" font-size="13" fill="#8FA0C8">hand-annotated photos</text>
