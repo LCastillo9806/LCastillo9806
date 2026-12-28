@@ -17,7 +17,7 @@ Currently researching **AI-based detection of postharvest disorders in purple pa
 
 <img src="assets/gulupascan-spotlight.svg" width="100%" alt="GulupaScan: photo, fruit mask, lesion mask, severity and PDF report, running offline on Android and iOS">
 
-**GulupaScan** is the app from my master's thesis. It segments the fruit, then the lesions, and turns that into a severity percentage, a 1–10 scale and a PDF report, all on the phone and without internet. It covers scab (*Cladosporium*), anthracnose (*Colletotrichum*) and bacterial spot (*Xanthomonas*), epidermal damages that cost growers their export grade.
+**GulupaScan** (v0.4) is the app from my master's thesis. It segments the fruit, then the lesions, and turns that into a severity percentage, a 1–10 scale and a PDF report, all on the phone and without internet. It covers scab (*Cladosporium*), anthracnose (*Colletotrichum*) and oil spot (*Xanthomonas*), epidermal damages that cost growers their export grade.
 
 > 🔒 The repository is private for now while the thesis is in progress.
 
@@ -34,7 +34,7 @@ Currently researching **AI-based detection of postharvest disorders in purple pa
   </tr>
   <tr>
     <td><a href="https://github.com/LCastillo9806/mlds-m2u4-clustering-no-supervisado"><img src="assets/card-unsupervised.svg" width="100%" alt="Unsupervised learning and PCA"></a></td>
-    <td><a href="https://github.com/LCastillo9806/Proyecto-Flores---Fenologia-"><img src="assets/card-fenologia.svg" width="100%" alt="Rose phenology from drones"></a></td>
+    <td><a href="https://rpubs.com/lcastillo21_"><img src="assets/card-maps.svg" width="100%" alt="Pathogen distribution maps on RPubs"></a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/LCastillo9806/sistema-transporte-sql-sqlite"><img src="assets/card-voice-sql.svg" width="100%" alt="Voice assistant over SQL"></a></td>
@@ -48,7 +48,8 @@ Most of my data science work comes from the **[Diploma in Machine Learning & Dat
 
 | Theme | Repositories |
 |---|---|
-| 🌾 **Data science for plant health** | [Spittlebug in sugarcane](https://github.com/LCastillo9806/analisis-espacial-salivazo-cana) · [Rose phenology from drones](https://github.com/LCastillo9806/Proyecto-Flores---Fenologia-) |
+| 🌾 **Data science for plant health** | [Spittlebug in sugarcane](https://github.com/LCastillo9806/analisis-espacial-salivazo-cana) |
+| 🗺️ **Maps & spatial modelling (R)** | [33 notebooks on RPubs](https://rpubs.com/lcastillo21_): MaxEnt niche models for *Fusarium oxysporum* f. sp. *cubense* and *Spodoptera frugiperda* · airborne LiDAR · Moran's I · pest, disease and weed sampling · interactive cartography |
 | 🧠 **Supervised learning** | [scikit-learn basics](https://github.com/LCastillo9806/mlds-m2u1-introduccion-scikit-learn) · [Evaluation & overfitting](https://github.com/LCastillo9806/mlds-m2u2-evaluacion-sobreajuste) · [Non-linear classification & time series](https://github.com/LCastillo9806/mlds-m2u3-clasificacion-no-lineal-series-tiempo) · [MNIST: KNN, SVM, MLP, CNN](https://github.com/LCastillo9806/clasificacion-digitos-mnist-redes-neuronales) |
 | 🔍 **Unsupervised learning** | [K-Means & hierarchical clustering](https://github.com/LCastillo9806/mlds-m2u4-clustering-no-supervisado) · [PCA, eigenfaces & pipelines](https://github.com/LCastillo9806/mlds-m2u5-pca-pipelines-eigenfaces) |
 | 🐍 **Python data libraries** | [Python & NumPy](https://github.com/LCastillo9806/mlds-m1u1-python-numpy) · [pandas](https://github.com/LCastillo9806/mlds-m1u2-pandas-analisis-datos) · [Inferential statistics](https://github.com/LCastillo9806/mlds-m1u3-estadistica-inferencial-modelado) · [Matplotlib & Seaborn](https://github.com/LCastillo9806/mlds-m1u4-visualizacion-matplotlib-seaborn) · [Plotly, GeoPandas & Folium](https://github.com/LCastillo9806/mlds-m1u5-visualizacion-geoespacial-plotly) |

@@ -46,16 +46,16 @@
 <text x="1058.0" y="264" text-anchor="middle" class="serif" font-size="18" font-weight="700" fill="#2E1A24">Report</text>
 <text x="1058.0" y="282" text-anchor="middle" class="sans" font-size="12" fill="#6E5F55">PDF for growers</text>
 <line x1="48" y1="318" x2="48" y2="370" stroke="#6B2D5C" stroke-width="3"/>
-<text x="62" y="344" class="serif" font-size="24" font-weight="700" fill="#6B2D5C">2-stage</text>
-<text x="62" y="366" class="sans" font-size="13" fill="#6E5F55">instance segmentation</text>
+<text x="62" y="344" class="serif" font-size="24" font-weight="700" fill="#6B2D5C">883</text>
+<text x="62" y="366" class="sans" font-size="13" fill="#6E5F55">hand-annotated photos</text>
 <line x1="328" y1="318" x2="328" y2="370" stroke="#6B2D5C" stroke-width="3"/>
-<text x="342" y="344" class="serif" font-size="24" font-weight="700" fill="#6B2D5C">≈3.3 MB</text>
-<text x="342" y="366" class="sans" font-size="13" fill="#6E5F55">per INT8 ONNX model</text>
+<text x="342" y="344" class="serif" font-size="24" font-weight="700" fill="#6B2D5C">79.8 %</text>
+<text x="342" y="366" class="sans" font-size="13" fill="#6E5F55">correct commercial grade</text>
 <line x1="608" y1="318" x2="608" y2="370" stroke="#6B2D5C" stroke-width="3"/>
 <text x="622" y="344" class="serif" font-size="24" font-weight="700" fill="#6B2D5C">3 diseases</text>
-<text x="622" y="366" class="sans" font-size="13" fill="#6E5F55">scab · anthracnose · bacterial spot</text>
+<text x="622" y="366" class="sans" font-size="13" fill="#6E5F55">scab · anthracnose · oil spot</text>
 <line x1="888" y1="318" x2="888" y2="370" stroke="#6B2D5C" stroke-width="3"/>
-<text x="902" y="344" class="serif" font-size="24" font-weight="700" fill="#6B2D5C">100 % offline</text>
-<text x="902" y="366" class="sans" font-size="13" fill="#6E5F55">Android &amp; iOS</text>
+<text x="902" y="344" class="serif" font-size="24" font-weight="700" fill="#6B2D5C">~0.3 s</text>
+<text x="902" y="366" class="sans" font-size="13" fill="#6E5F55">per photo · 100 % offline</text>
 <text x="48" y="404" class="sans" font-size="13" fill="#2E1A24">Universidad Nacional de Colombia · advisor: Joaquín G. Ramírez Gil, Ph.D. · related work presented at APS Plant Health 2026 and ASCOLFI 2026</text>
 </svg>
