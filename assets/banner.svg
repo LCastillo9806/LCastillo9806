@@ -1,78 +1,122 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
 <defs>
-  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-    <path d="M24 0H0V24" fill="none" stroke="#CDBFA6" stroke-opacity=".35" stroke-width="1"/>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1024"/><stop offset="1" stop-color="#121B3D"/></linearGradient>
+  <pattern id="hex" width="28" height="48.5" patternUnits="userSpaceOnUse" patternTransform="scale(1)">
+    <path d="M14 0 L28 8.08 L28 24.25 L14 32.33 L0 24.25 L0 8.08 Z M14 32.33 L14 48.5" fill="none" stroke="#2A3A6B" stroke-opacity=".35" stroke-width="1"/>
   </pattern>
+  <radialGradient id="glowc" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#33E1ED" stop-opacity=".18"/><stop offset="1" stop-color="#33E1ED" stop-opacity="0"/></radialGradient>
   <style>
-    .serif{font-family:Georgia,'Times New Roman',serif} .sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif} .mono{font-family:Consolas,'Liberation Mono',Menlo,monospace}
-    
-    .draw{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 3.5s ease-out forwards}
-    @keyframes draw{to{stroke-dashoffset:0}}
-    .dot{animation:fade 4s ease-in-out infinite}
-    .d2{animation-delay:.8s} .d3{animation-delay:1.6s} .d4{animation-delay:2.4s}
-    @keyframes fade{0%,100%{opacity:.35}50%{opacity:1}}
-    .scan{animation:scan 3.2s ease-in-out infinite}
-    @keyframes scan{0%{transform:translateY(0)}50%{transform:translateY(150px)}100%{transform:translateY(0)}}
-    .pulse{animation:pulse 2.4s ease-in-out infinite}
-    @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
-    
+    .sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif} .mono{font-family:Consolas,'Liberation Mono',Menlo,monospace}
+    .pulse{animation:pulse 2.4s ease-in-out infinite} @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    .blink{animation:blink 1.2s steps(2) infinite} @keyframes blink{50%{opacity:0}}
+    .scan{animation:scan 3.2s ease-in-out infinite}@keyframes scan{0%{transform:translateY(0)}50%{transform:translateY(140px)}100%{transform:translateY(0)}}
+    .spin{animation:spin 30s linear infinite;transform-origin:950px 170px}@keyframes spin{to{transform:rotate(360deg)}}
+    .grow{stroke-dasharray:600;stroke-dashoffset:600;animation:grow 5s ease-out infinite alternate}@keyframes grow{to{stroke-dashoffset:0}}
   </style>
 </defs>
-<rect x="1" y="1" width="1198" height="338" rx="14" fill="#F5EFE3" stroke="#2E1A24" stroke-opacity=".25" stroke-width="1.5"/>
-<rect x="1" y="1" width="1198" height="338" rx="14" fill="url(#grid)"/>
+<rect width="1200" height="340" rx="16" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="16" fill="url(#hex)"/>
+<rect x=".75" y=".75" width="1198.5" height="338.5" rx="16" fill="none" stroke="#2A3A6B" stroke-width="1.5"/>
 
-<text x="60" y="70" class="mono" font-size="13" letter-spacing="2.5" fill="#C2562B">FIELD NOTES · PLANT PATHOLOGY × DATA SCIENCE</text>
-<text x="60" y="132" class="serif" font-size="46" font-weight="700" fill="#6B2D5C">Luis Alberto</text>
-<text x="60" y="184" class="serif" font-size="46" font-weight="700" fill="#2E1A24">Castillo Sanabria</text>
-<path class="draw" d="M62 200 C 180 192, 330 206, 470 196" fill="none" stroke="#C2562B" stroke-width="3.5" stroke-linecap="round"/>
-<text x="60" y="236" class="sans" font-size="18" fill="#2E1A24">Agronomic Engineer · M.Sc. Candidate in Plant Pathology</text>
-<text x="60" y="262" class="sans" font-size="16" fill="#6E5F55">Universidad Nacional de Colombia · Bogotá</text>
-<text x="60" y="302" class="sans" font-size="13" font-weight="700" fill="#6B2D5C">Plant disease detection</text>
-<rect x="60" y="308" width="162" height="2.5" fill="#6B2D5C" opacity=".55"/>
-<text x="242" y="302" class="sans" font-size="13" font-weight="700" fill="#C2562B">Computer vision</text>
-<rect x="242" y="308" width="105" height="2.5" fill="#C2562B" opacity=".55"/>
-<text x="367" y="302" class="sans" font-size="13" font-weight="700" fill="#5E7A2E">Machine learning</text>
-<rect x="367" y="308" width="112" height="2.5" fill="#5E7A2E" opacity=".55"/>
-<text x="499" y="302" class="sans" font-size="13" font-weight="700" fill="#D49A2A">Postharvest</text>
-<rect x="499" y="308" width="77" height="2.5" fill="#D49A2A" opacity=".55"/>
-<text x="596" y="302" class="sans" font-size="13" font-weight="700" fill="#2E1A24">Remote sensing</text>
-<rect x="596" y="308" width="98" height="2.5" fill="#2E1A24" opacity=".55"/>
-<rect x="710" y="26" width="440" height="288" rx="10" fill="#EDE4D3" fill-opacity=".75" stroke="#2E1A24" stroke-opacity=".2"/>
-<path class="draw" d="M940 70 C 990 40,1040 70,1020 110 C 1005 140,1050 160,1075 140 C 1095 122,1078 100,1062 112" fill="none" stroke="#5E7A2E" stroke-width="2.2"/>
-<path d="M750 60 C 810 70,870 70,940 70" fill="none" stroke="#5E7A2E" stroke-width="4" stroke-linecap="round"/>
-<path d="M880 70 C 878 90,886 110,890 132" fill="none" stroke="#5E7A2E" stroke-width="3"/>
-<g transform="translate(790,66) rotate(200) scale(0.85)">
-  <path d="M0 0 C -6 -30,-40 -52,-52 -70 C -30 -66,-14 -58,-4 -46 C -6 -70,-2 -92,8 -106 C 16 -90,18 -70,14 -46 C 26 -58,42 -66,64 -68 C 52 -50,20 -28,0 0 Z"
-        fill="#5E7A2E" fill-opacity=".88" stroke="#2E1A24" stroke-opacity=".55" stroke-width="1.4"/>
-  <path d="M0 0 L8 -100 M2 -30 L-46 -66 M4 -30 L58 -64" stroke="#F5EFE3" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+<text x="60" y="66" class="mono" font-size="13" letter-spacing="3" fill="#33E1ED">LAB NOTEBOOK // PLANT PATHOLOGY × COMPUTER VISION</text>
+<text x="60" y="124" class="sans" font-size="44" font-weight="800" fill="#E8EEFF">Luis Alberto</text>
+<text x="60" y="174" class="sans" font-size="44" font-weight="800" fill="#E8EEFF">Castillo Sanabria</text>
+<rect x="60" y="190" width="64" height="4" fill="#33E1ED"/><rect x="128" y="190" width="24" height="4" fill="#FF4FA3"/><rect x="156" y="190" width="12" height="4" fill="#9BE15D"/>
+<text x="60" y="226" class="sans" font-size="18" fill="#E8EEFF">Agronomic Engineer · M.Sc. Candidate in Plant Pathology</text>
+<text x="60" y="252" class="sans" font-size="15.5" fill="#8FA0C8">Universidad Nacional de Colombia · Bogotá</text>
+<rect x="60" y="278" width="189" height="28" fill="#FF4FA3" fill-opacity=".08"/>
+<g stroke="#FF4FA3" stroke-width="1.6" fill="none"><path d="M60 285 V278 H67"/><path d="M242 278 H249 V285"/><path d="M60 299 V306 H67"/><path d="M242 306 H249 V299"/></g>
+<text x="71" y="297" class="mono" font-size="12.5" font-weight="700" fill="#FF4FA3">Plant disease detection</text>
+<rect x="259" y="278" width="131" height="28" fill="#33E1ED" fill-opacity=".08"/>
+<g stroke="#33E1ED" stroke-width="1.6" fill="none"><path d="M259 285 V278 H266"/><path d="M383 278 H390 V285"/><path d="M259 299 V306 H266"/><path d="M383 306 H390 V299"/></g>
+<text x="270" y="297" class="mono" font-size="12.5" font-weight="700" fill="#33E1ED">Computer vision</text>
+<rect x="400" y="278" width="138" height="28" fill="#8B6CFF" fill-opacity=".08"/>
+<g stroke="#8B6CFF" stroke-width="1.6" fill="none"><path d="M400 285 V278 H407"/><path d="M531 278 H538 V285"/><path d="M400 299 V306 H407"/><path d="M531 306 H538 V299"/></g>
+<text x="411" y="297" class="mono" font-size="12.5" font-weight="700" fill="#8B6CFF">Machine learning</text>
+<rect x="548" y="278" width="95" height="28" fill="#9BE15D" fill-opacity=".08"/>
+<g stroke="#9BE15D" stroke-width="1.6" fill="none"><path d="M548 285 V278 H555"/><path d="M636 278 H643 V285"/><path d="M548 299 V306 H555"/><path d="M636 306 H643 V299"/></g>
+<text x="559" y="297" class="mono" font-size="12.5" font-weight="700" fill="#9BE15D">Maps &amp; GIS</text>
+<rect x="653" y="278" width="102" height="28" fill="#FFB547" fill-opacity=".08"/>
+<g stroke="#FFB547" stroke-width="1.6" fill="none"><path d="M653 285 V278 H660"/><path d="M748 278 H755 V285"/><path d="M653 299 V306 H660"/><path d="M748 306 H755 V299"/></g>
+<text x="664" y="297" class="mono" font-size="12.5" font-weight="700" fill="#FFB547">Postharvest</text>
+<circle cx="955" cy="170" r="158" fill="url(#glowc)"/>
+<defs><clipPath id="fov"><circle cx="955" cy="170" r="118"/></clipPath></defs>
+<circle cx="955" cy="170" r="118" fill="#070B1A" stroke="#33E1ED" stroke-opacity=".7" stroke-width="2"/>
+<g class="spin"><circle cx="955" cy="170" r="130" fill="none" stroke="#33E1ED" stroke-opacity=".5" stroke-dasharray="2 10" stroke-width="2"/></g>
+<line x1="1093.0" y1="170.0" x2="1101.0" y2="170.0" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="1090.2" y1="206.2" x2="1096.0" y2="207.8" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="1076.2" y1="240.0" x2="1081.4" y2="243.0" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="1052.6" y1="267.6" x2="1058.2" y2="273.2" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="1025.0" y1="291.2" x2="1028.0" y2="296.4" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="991.2" y1="305.2" x2="992.8" y2="311.0" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="955.0" y1="308.0" x2="955.0" y2="316.0" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="918.8" y1="305.2" x2="917.2" y2="311.0" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="885.0" y1="291.2" x2="882.0" y2="296.4" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="857.4" y1="267.6" x2="851.8" y2="273.2" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="833.8" y1="240.0" x2="828.6" y2="243.0" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="819.8" y1="206.2" x2="814.0" y2="207.8" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="817.0" y1="170.0" x2="809.0" y2="170.0" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="819.8" y1="133.8" x2="814.0" y2="132.2" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="833.8" y1="100.0" x2="828.6" y2="97.0" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="857.4" y1="72.4" x2="851.8" y2="66.8" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="885.0" y1="48.8" x2="882.0" y2="43.6" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="918.8" y1="34.8" x2="917.2" y2="29.0" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="955.0" y1="32.0" x2="955.0" y2="24.0" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="991.2" y1="34.8" x2="992.8" y2="29.0" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="1025.0" y1="48.8" x2="1028.0" y2="43.6" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="1052.6" y1="72.4" x2="1058.2" y2="66.8" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="1076.2" y1="100.0" x2="1081.4" y2="97.0" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="1090.2" y1="133.8" x2="1096.0" y2="132.2" stroke="#33E1ED" stroke-opacity=".55" stroke-width="1.4"/>
+<g clip-path="url(#fov)">
+<path class="grow" d="M860.0 255.0 Q880.6 252.7 904.4 248.0 M904.4 248.0 Q915.4 241.6 936.8 246.9 M936.8 246.9 Q945.0 247.3 959.0 254.0 M959.0 254.0 Q964.5 264.0 970.7 266.0 M959.0 254.0 Q963.1 255.4 963.1 267.3 M904.4 248.0 Q918.9 256.4 923.2 267.3 M923.2 267.3 Q927.0 281.2 932.0 284.6 M932.0 284.6 Q927.8 287.2 933.3 298.6 M932.0 284.6 Q934.1 291.0 928.1 295.6 M923.2 267.3 Q937.0 267.5 939.0 263.6 M939.0 263.6 Q948.2 266.1 948.8 257.4 M860.0 255.0 Q867.6 272.7 875.7 287.1 M875.7 287.1 Q879.6 293.4 887.3 310.1 M887.3 310.1 Q882.3 318.4 888.7 328.5 M888.7 328.5 Q885.2 336.4 890.8 341.7 M887.3 310.1 Q892.8 305.0 902.8 310.1 M902.8 310.1 Q902.7 307.0 913.8 311.2 M875.7 287.1 Q874.2 294.3 863.1 304.5 M863.1 304.5 Q859.1 312.7 854.6 317.4 M854.6 317.4 Q851.8 323.1 847.6 326.0 M860.0 255.0 Q842.4 265.0 829.6 278.9 M829.6 278.9 Q822.5 281.8 803.7 289.2 M803.7 289.2 Q796.0 289.6 786.1 298.8 M786.1 298.8 Q777.4 299.6 772.6 304.0 M786.1 298.8 Q780.4 303.2 786.2 310.8 M803.7 289.2 Q794.2 287.6 790.3 279.1 M790.3 279.1 Q788.3 283.3 778.7 276.2 M790.3 279.1 Q788.4 276.6 788.0 269.4 M829.6 278.9 Q829.4 286.7 823.5 301.3 M823.5 301.3 Q818.0 312.6 818.0 317.1 M818.0 317.1 Q824.3 320.8 819.6 329.0 M823.5 301.3 Q816.2 304.3 810.7 306.9 M810.7 306.9 Q805.3 308.8 800.7 307.5 M810.7 306.9 Q813.4 312.3 808.1 314.8 M860.0 255.0 Q842.6 246.5 819.1 226.9 M819.1 226.9 Q809.6 220.5 790.7 205.4 M790.7 205.4 Q789.4 190.0 776.9 183.7 M776.9 183.7 Q764.5 181.1 763.3 171.1 M776.9 183.7 Q767.1 183.3 762.2 178.9 M790.7 205.4 Q786.3 191.4 792.4 184.1 M792.4 184.1 Q794.8 172.1 787.9 169.3 M792.4 184.1 Q793.8 176.4 800.7 174.3 M860.0 255.0 Q867.2 228.0 885.2 211.8 M885.2 211.8 Q888.4 198.6 902.9 180.3 M902.9 180.3 Q909.3 165.0 915.9 157.9 M915.9 157.9 Q915.5 147.3 917.7 139.3 M915.9 157.9 Q911.2 145.8 909.4 143.8 M902.9 180.3 Q914.2 178.9 922.5 171.3 M922.5 171.3 Q934.2 165.8 935.2 162.2 M922.5 171.3 Q924.3 167.4 935.0 174.8 M885.2 211.8 Q901.5 211.4 913.1 200.6 M913.1 200.6 Q928.0 199.3 934.5 197.3 M934.5 197.3 Q937.3 193.1 949.5 193.1 M913.1 200.6 Q909.4 186.9 916.7 182.9 M916.7 182.9 Q920.0 172.7 914.2 170.2 M916.7 182.9 Q917.1 184.3 909.5 174.9" fill="none" stroke="#FF4FA3" stroke-opacity=".55" stroke-width="1.3"/>
+<path class="grow" d="M1055.0 80.0 Q1073.2 73.1 1087.8 76.5 M1087.8 76.5 Q1098.1 70.4 1111.5 74.9 M1111.5 74.9 Q1114.5 73.5 1128.6 73.8 M1128.6 73.8 Q1129.1 70.0 1139.5 68.0 M1128.6 73.8 Q1130.4 75.3 1134.6 65.4 M1111.5 74.9 Q1116.6 69.8 1120.0 63.3 M1120.0 63.3 Q1118.9 60.7 1127.4 56.3 M1120.0 63.3 Q1123.4 61.1 1128.5 63.3 M1087.8 76.5 Q1092.7 69.7 1102.4 63.1 M1102.4 63.1 Q1106.2 58.8 1111.2 51.9 M1111.2 51.9 Q1112.6 42.9 1113.7 41.9 M1111.2 51.9 Q1110.8 52.3 1108.6 43.7 M1102.4 63.1 Q1100.6 59.3 1099.5 51.5 M1099.5 51.5 Q1099.2 50.0 1094.0 44.9 M1055.0 80.0 Q1055.5 105.6 1059.5 128.6 M1059.5 128.6 Q1057.8 143.5 1062.9 163.6 M1062.9 163.6 Q1059.9 181.1 1059.4 188.6 M1059.4 188.6 Q1054.1 196.5 1056.9 206.7 M1059.4 188.6 Q1054.4 189.7 1045.1 193.7 M1062.9 163.6 Q1050.7 167.4 1046.2 176.4 M1046.2 176.4 Q1042.5 184.1 1038.1 189.2 M1055.0 80.0 Q1033.3 76.5 1014.1 75.5 M1014.1 75.5 Q998.1 70.5 984.5 72.9 M984.5 72.9 Q974.8 62.4 966.6 61.3 M966.6 61.3 Q955.8 57.3 954.6 51.7 M966.6 61.3 Q962.2 59.9 955.1 67.0 M984.5 72.9 Q980.8 64.4 977.9 56.4 M977.9 56.4 Q968.5 50.0 968.7 47.5 M977.9 56.4 Q978.5 52.2 968.4 51.4 M1055.0 80.0 Q1047.5 62.9 1049.8 37.5 M1049.8 37.5 Q1053.1 20.4 1046.7 6.8 M1046.7 6.8 Q1043.0 -3.5 1038.4 -13.9 M1038.4 -13.9 Q1037.8 -18.2 1034.6 -29.4 M1046.7 6.8 Q1046.8 -6.1 1058.2 -7.7 M1058.2 -7.7 Q1058.3 -11.4 1064.1 -19.7 M1058.2 -7.7 Q1058.0 -15.2 1058.5 -18.8 M1049.8 37.5 Q1041.1 33.7 1028.7 22.7 M1028.7 22.7 Q1021.6 25.9 1010.6 19.1 M1010.6 19.1 Q1007.7 15.8 998.7 13.0 M1010.6 19.1 Q1010.6 9.4 1004.8 9.6 M1028.7 22.7 Q1024.8 18.9 1029.4 7.3 M1029.4 7.3 Q1034.1 0.7 1034.9 -2.3" fill="none" stroke="#FF4FA3" stroke-opacity=".45" stroke-width="1.2"/>
+<ellipse cx="861.4" cy="198.9" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(119 861.4 198.9)"/>
+<ellipse cx="852.5" cy="202.0" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(48 852.5 202.0)"/>
+<ellipse cx="993.5" cy="258.4" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(161 993.5 258.4)"/>
+<ellipse cx="890.2" cy="113.6" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(114 890.2 113.6)"/>
+<ellipse cx="927.7" cy="248.3" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(177 927.7 248.3)"/>
+<ellipse cx="889.2" cy="95.9" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(101 889.2 95.9)"/>
+<ellipse cx="1053.5" cy="147.8" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(157 1053.5 147.8)"/>
+<ellipse cx="896.3" cy="89.1" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(135 896.3 89.1)"/>
+<ellipse cx="1029.8" cy="201.4" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(61 1029.8 201.4)"/>
+<ellipse cx="870.0" cy="108.5" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(83 870.0 108.5)"/>
+<ellipse cx="855.4" cy="209.0" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(132 855.4 209.0)"/>
+<ellipse cx="964.2" cy="258.9" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(1 964.2 258.9)"/>
+<ellipse cx="905.5" cy="89.3" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(71 905.5 89.3)"/>
+<ellipse cx="873.6" cy="224.0" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(21 873.6 224.0)"/>
+<ellipse cx="931.4" cy="83.1" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(58 931.4 83.1)"/>
+<ellipse cx="874.3" cy="163.5" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(144 874.3 163.5)"/>
+<ellipse cx="964.5" cy="77.7" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(74 964.5 77.7)"/>
+<ellipse cx="871.3" cy="242.4" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(175 871.3 242.4)"/>
+<ellipse cx="1041.7" cy="170.3" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(13 1041.7 170.3)"/>
+<ellipse cx="845.6" cy="190.9" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(101 845.6 190.9)"/>
+<ellipse cx="869.1" cy="217.4" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(50 869.1 217.4)"/>
+<ellipse cx="970.8" cy="82.8" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(22 970.8 82.8)"/>
+<ellipse cx="924.8" cy="244.6" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(104 924.8 244.6)"/>
+<ellipse cx="959.2" cy="86.3" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(63 959.2 86.3)"/>
+<ellipse cx="933.6" cy="92.6" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(119 933.6 92.6)"/>
+<ellipse cx="979.9" cy="88.0" rx="2.6" ry="1.6" fill="#9BE15D" fill-opacity=".6" transform="rotate(143 979.9 88.0)"/>
+<defs><radialGradient id="fr" cx=".38" cy=".34" r=".75"><stop offset="0" stop-color="#9B4FC9"/><stop offset=".6" stop-color="#55246F"/><stop offset="1" stop-color="#2A1038"/></radialGradient></defs>
+<circle cx="951" cy="176" r="56" fill="url(#fr)"/>
+<ellipse cx="927" cy="148" rx="16" ry="9" fill="#fff" opacity=".15" transform="rotate(-30 927 148)"/>
+<path d="M955 112 C 959 98,969 90,981 86" stroke="#9BE15D" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M981 86 C 1011 58,1055 70,1063 84 C 1037 102,1003 102,981 86 Z" fill="#9BE15D" fill-opacity=".85"/>
+<circle cx="971" cy="192" r="8" fill="#FFB547" fill-opacity=".9"/>
+<circle cx="983" cy="180" r="4.5" fill="#FFB547" fill-opacity=".9"/>
+<circle cx="927" cy="206" r="6" fill="#FFB547" fill-opacity=".9"/>
+<circle cx="955" cy="216" r="3.5" fill="#FFB547" fill-opacity=".9"/>
+<rect x="959" y="172" width="34" height="32" fill="none" stroke="#FFB547" stroke-width="2" class="pulse"/>
+<rect x="957" y="156" width="70" height="14" fill="#FFB547" class="pulse"/>
+<text x="961" y="167" class="mono pulse" font-size="10.5" font-weight="700" fill="#1A1206">scab 0.91</text>
+<rect x="918" y="197" width="18" height="18" fill="none" stroke="#FFB547" stroke-width="2" class="pulse"/>
+<g class="scan"><rect x="837" y="62" width="236" height="2.5" fill="#33E1ED"/><rect x="837" y="44" width="236" height="18" fill="#33E1ED" opacity=".12"/></g>
 </g>
-<g transform="translate(930,72) rotate(160) scale(0.6)">
-  <path d="M0 0 C -6 -30,-40 -52,-52 -70 C -30 -66,-14 -58,-4 -46 C -6 -70,-2 -92,8 -106 C 16 -90,18 -70,14 -46 C 26 -58,42 -66,64 -68 C 52 -50,20 -28,0 0 Z"
-        fill="#7A9440" fill-opacity=".88" stroke="#2E1A24" stroke-opacity=".55" stroke-width="1.4"/>
-  <path d="M0 0 L8 -100 M2 -30 L-46 -66 M4 -30 L58 -64" stroke="#F5EFE3" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
-</g>
-<circle cx="890" cy="195" r="66" fill="#6B2D5C" stroke="#2E1A24" stroke-width="1.6"/>
-<path d="M848 169 C 854 145,874 135,892 133" fill="none" stroke="#F5EFE3" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/>
-<circle cx="918" cy="213" r="9" fill="#D49A2A" fill-opacity=".85" stroke="#2E1A24" stroke-opacity=".4"/>
-<circle cx="934" cy="197" r="5" fill="#D49A2A" fill-opacity=".85" stroke="#2E1A24" stroke-opacity=".4"/>
-<circle cx="870" cy="227" r="6" fill="#D49A2A" fill-opacity=".85" stroke="#2E1A24" stroke-opacity=".4"/>
-<circle cx="906" cy="235" r="4" fill="#D49A2A" fill-opacity=".85" stroke="#2E1A24" stroke-opacity=".4"/>
-<rect x="906" y="201" width="26" height="24" fill="none" stroke="#C2562B" stroke-width="2.2" class="pulse"/>
-<rect x="899" y="184" width="70" height="15" rx="3" fill="#F5EFE3" class="pulse"/>
-<text x="902" y="195" class="mono pulse" font-size="11" font-weight="700" fill="#C2562B">scab 0.91</text>
-<rect x="862" y="219" width="16" height="16" fill="none" stroke="#C2562B" stroke-width="2.2" class="pulse"/>
-<g stroke="#2E1A24" stroke-width="3" fill="none" stroke-linecap="round"><path d="M804 137 v-22 h22"/><path d="M976 137 v-22 h-22"/><path d="M804 253 v22 h22"/><path d="M976 253 v22 h-22"/></g>
-<g class="scan"><rect x="804" y="117" width="172" height="2.5" fill="#5E7A2E"/><rect x="804" y="103" width="172" height="14" fill="#5E7A2E" opacity=".12"/></g>
-<text x="990" y="231" class="mono" font-size="11.5" fill="#2E1A24">severity: 6.4 %</text>
-<text x="990" y="247" class="mono" font-size="11.5" fill="#2E1A24">scale: 3/10</text>
-<circle class="dot d1" cx="1030" cy="165" r="4" fill="#5E7A2E"/>
-<circle class="dot d2" cx="1042" cy="173" r="4" fill="#5E7A2E"/>
-<circle class="dot d3" cx="1024" cy="179" r="4" fill="#5E7A2E"/>
-<circle class="dot d4" cx="1068" cy="145" r="4" fill="#C2562B"/>
-<circle class="dot d1" cx="1080" cy="155" r="4" fill="#C2562B"/>
-<circle class="dot d2" cx="1072" cy="135" r="4" fill="#C2562B"/>
-<circle class="dot d3" cx="1100" cy="177" r="4" fill="#D49A2A"/>
-<circle class="dot d4" cx="1110" cy="187" r="4" fill="#D49A2A"/>
-<circle class="dot d1" cx="1096" cy="191" r="4" fill="#D49A2A"/>
-<text x="724" y="300" class="serif" font-size="13" font-style="italic" fill="#6E5F55">Fig. 1 — Passiflora edulis f. edulis: from field sample to data</text>
+<g stroke="#33E1ED" stroke-opacity=".45" stroke-width="1"><line x1="837" y1="170" x2="855" y2="170"/><line x1="1055" y1="170" x2="1073" y2="170"/><line x1="955" y1="52" x2="955" y2="70"/><line x1="955" y1="270" x2="955" y2="288"/></g>
+<text x="700" y="56" class="mono" font-size="11" fill="#33E1ED">FOV-01 · 40×</text>
+<text x="700" y="74" class="mono" font-size="11" font-style="italic" fill="#8FA0C8">P. edulis f. edulis</text>
+<text x="1100" y="246" class="mono" font-size="11.5" fill="#FFB547">severity</text>
+<text x="1100" y="264" class="mono" font-size="17" font-weight="700" fill="#E8EEFF">6.4 %</text>
+<text x="1100" y="284" class="mono" font-size="11.5" fill="#8FA0C8">scale 3/10</text>
+<circle cx="1106" cy="66" r="4" fill="#FF4FA3" class="blink"/><text x="1116" y="70" class="mono" font-size="11" fill="#FF4FA3">LIVE</text>
+<line x1="1100" y1="300" x2="1150" y2="300" stroke="#E8EEFF" stroke-width="2"/><text x="1100" y="316" class="mono" font-size="10" fill="#8FA0C8">100 µm</text>
 </svg>
