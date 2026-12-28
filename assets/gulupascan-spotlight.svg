@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#CDBFA6" stroke-opacity=".35" stroke-width="1"/>
+  </pattern>
+  <style>
+    .serif{font-family:Georgia,'Times New Roman',serif} .sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif} .mono{font-family:Consolas,'Liberation Mono',Menlo,monospace}
+    .pulse{animation:p 2.6s ease-in-out infinite}@keyframes p{0%,100%{opacity:.4}50%{opacity:1}}
+    .flow{stroke-dasharray:5 6;animation:f 3s linear infinite}@keyframes f{to{stroke-dashoffset:-44}}
+  </style>
+</defs>
+<rect x="1" y="1" width="1198" height="428" rx="14" fill="#F5EFE3" stroke="#2E1A24" stroke-opacity=".25" stroke-width="1.5"/>
+<rect x="1" y="1" width="1198" height="428" rx="14" fill="url(#grid)"/>
+
+<rect x="1" y="1" width="12" height="428" rx="6" fill="#6B2D5C"/>
+<text x="48" y="58" class="mono" font-size="13" letter-spacing="2.5" fill="#C2562B">THESIS SPOTLIGHT · M.SC. PLANT PATHOLOGY</text>
+<text x="48" y="104" class="serif" font-size="40" font-weight="700" fill="#6B2D5C">GulupaScan</text>
+<text x="316" y="104" class="serif" font-size="20" font-style="italic" fill="#6E5F55">epidermal damage severity in purple passion fruit, on the phone</text>
+<rect x="48" y="140" width="196" height="150" rx="10" fill="#EDE4D3" stroke="#2E1A24" stroke-opacity=".3"/>
+<text x="62" y="164" class="mono" font-size="12" fill="#C2562B">STEP 1</text>
+<rect x="126.0" y="176" width="40" height="68" rx="7" fill="none" stroke="#2E1A24" stroke-width="2"/><circle cx="146.0" cy="204" r="13" fill="#6B2D5C"/><rect x="140.0" y="232" width="12" height="3" rx="1.5" fill="#2E1A24"/>
+<text x="146.0" y="264" text-anchor="middle" class="serif" font-size="18" font-weight="700" fill="#2E1A24">Photo</text>
+<text x="146.0" y="282" text-anchor="middle" class="sans" font-size="12" fill="#6E5F55">Android / iOS camera</text>
+<path class="flow" d="M248 210 H272" stroke="#C2562B" stroke-width="2.4"/><path d="M268 205 L274 210 L268 215" fill="none" stroke="#C2562B" stroke-width="2.4"/>
+<rect x="276" y="140" width="196" height="150" rx="10" fill="#EDE4D3" stroke="#2E1A24" stroke-opacity=".3"/>
+<text x="290" y="164" class="mono" font-size="12" fill="#C2562B">STEP 2</text>
+<circle cx="374.0" cy="210" r="28" fill="#6B2D5C"/><circle cx="374.0" cy="210" r="34" fill="none" stroke="#5E7A2E" stroke-width="2.5" stroke-dasharray="6 4" class="pulse"/>
+<text x="374.0" y="264" text-anchor="middle" class="serif" font-size="18" font-weight="700" fill="#2E1A24">Fruit mask</text>
+<text x="374.0" y="282" text-anchor="middle" class="sans" font-size="12" fill="#6E5F55">Model A · YOLO26n-seg</text>
+<path class="flow" d="M476 210 H500" stroke="#C2562B" stroke-width="2.4"/><path d="M496 205 L502 210 L496 215" fill="none" stroke="#C2562B" stroke-width="2.4"/>
+<rect x="504" y="140" width="196" height="150" rx="10" fill="#EDE4D3" stroke="#2E1A24" stroke-opacity=".3"/>
+<text x="518" y="164" class="mono" font-size="12" fill="#C2562B">STEP 3</text>
+<circle cx="602.0" cy="210" r="28" fill="#6B2D5C" fill-opacity=".35"/><circle cx="610.0" cy="216" r="8" fill="#D49A2A"/><circle cx="592.0" cy="222" r="5" fill="#D49A2A"/><rect x="600.0" y="206" width="22" height="20" fill="none" stroke="#C2562B" stroke-width="2" class="pulse"/>
+<text x="602.0" y="264" text-anchor="middle" class="serif" font-size="18" font-weight="700" fill="#2E1A24">Lesion mask</text>
+<text x="602.0" y="282" text-anchor="middle" class="sans" font-size="12" fill="#6E5F55">Model B · YOLO26n-seg</text>
+<path class="flow" d="M704 210 H728" stroke="#C2562B" stroke-width="2.4"/><path d="M724 205 L730 210 L724 215" fill="none" stroke="#C2562B" stroke-width="2.4"/>
+<rect x="732" y="140" width="196" height="150" rx="10" fill="#EDE4D3" stroke="#2E1A24" stroke-opacity=".3"/>
+<text x="746" y="164" class="mono" font-size="12" fill="#C2562B">STEP 4</text>
+<path d="M798.0 224 A32 32 0 0 1 862.0 224" fill="none" stroke="#CDBFA6" stroke-width="9"/><path d="M798.0 224 A32 32 0 0 1 822.0 193" fill="none" stroke="#C2562B" stroke-width="9"/><text x="830.0" y="226" text-anchor="middle" class="serif" font-size="18" font-weight="700" fill="#2E1A24">6.4%</text>
+<text x="830.0" y="264" text-anchor="middle" class="serif" font-size="18" font-weight="700" fill="#2E1A24">Severity</text>
+<text x="830.0" y="282" text-anchor="middle" class="sans" font-size="12" fill="#6E5F55">% area + scale 1–10</text>
+<path class="flow" d="M932 210 H956" stroke="#C2562B" stroke-width="2.4"/><path d="M952 205 L958 210 L952 215" fill="none" stroke="#C2562B" stroke-width="2.4"/>
+<rect x="960" y="140" width="196" height="150" rx="10" fill="#EDE4D3" stroke="#2E1A24" stroke-opacity=".3"/>
+<text x="974" y="164" class="mono" font-size="12" fill="#C2562B">STEP 5</text>
+<path d="M1036.0 178 h30 l14 14 v50 h-44 z" fill="#F5EFE3" stroke="#2E1A24" stroke-width="2"/><path d="M1066.0 178 v14 h14" fill="none" stroke="#2E1A24" stroke-width="2"/><rect x="1044.0" y="210" width="28" height="4" fill="#6B2D5C"/><rect x="1044.0" y="219" width="20" height="4" fill="#CDBFA6"/>
+<text x="1058.0" y="264" text-anchor="middle" class="serif" font-size="18" font-weight="700" fill="#2E1A24">Report</text>
+<text x="1058.0" y="282" text-anchor="middle" class="sans" font-size="12" fill="#6E5F55">PDF for growers</text>
+<line x1="48" y1="318" x2="48" y2="370" stroke="#6B2D5C" stroke-width="3"/>
+<text x="62" y="344" class="serif" font-size="24" font-weight="700" fill="#6B2D5C">2-stage</text>
+<text x="62" y="366" class="sans" font-size="13" fill="#6E5F55">instance segmentation</text>
+<line x1="328" y1="318" x2="328" y2="370" stroke="#6B2D5C" stroke-width="3"/>
+<text x="342" y="344" class="serif" font-size="24" font-weight="700" fill="#6B2D5C">≈3.3 MB</text>
+<text x="342" y="366" class="sans" font-size="13" fill="#6E5F55">per INT8 ONNX model</text>
+<line x1="608" y1="318" x2="608" y2="370" stroke="#6B2D5C" stroke-width="3"/>
+<text x="622" y="344" class="serif" font-size="24" font-weight="700" fill="#6B2D5C">3 diseases</text>
+<text x="622" y="366" class="sans" font-size="13" fill="#6E5F55">scab · anthracnose · bacterial spot</text>
+<line x1="888" y1="318" x2="888" y2="370" stroke="#6B2D5C" stroke-width="3"/>
+<text x="902" y="344" class="serif" font-size="24" font-weight="700" fill="#6B2D5C">100 % offline</text>
+<text x="902" y="366" class="sans" font-size="13" fill="#6E5F55">Android &amp; iOS</text>
+<text x="48" y="404" class="sans" font-size="13" fill="#2E1A24">Universidad Nacional de Colombia · advisor: Joaquín G. Ramírez Gil, Ph.D. · related work presented at APS Plant Health 2026 and ASCOLFI 2026</text>
+</svg>

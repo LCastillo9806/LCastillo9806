@@ -1,101 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1d14"/>
-      <stop offset="0.55" stop-color="#10291c"/>
-      <stop offset="1" stop-color="#231228"/>
-    </linearGradient>
-    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#8be38f"/>
-      <stop offset="1" stop-color="#d7a6f2"/>
-    </linearGradient>
-    <radialGradient id="fruit" cx="0.38" cy="0.35" r="0.75">
-      <stop offset="0" stop-color="#a45cc2"/>
-      <stop offset="0.6" stop-color="#5d2741"/>
-      <stop offset="1" stop-color="#2c1020"/>
-    </radialGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#7ddc8a" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#7ddc8a" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="round"><rect width="1200" height="320" rx="18"/></clipPath>
-    <style>
-      .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
-      .sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
-      .tw{animation:tw 3s ease-in-out infinite}
-      .tw2{animation:tw 4.5s ease-in-out infinite 1s}
-      @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
-      .scan{animation:scan 3.2s ease-in-out infinite}
-      @keyframes scan{0%{transform:translateY(0)}50%{transform:translateY(150px)}100%{transform:translateY(0)}}
-      .pulse{animation:pulse 2.4s ease-in-out infinite}
-      @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
-      .flow{stroke-dasharray:6 8;animation:flow 6s linear infinite}
-      @keyframes flow{to{stroke-dashoffset:-140}}
-    </style>
-  </defs>
-  <g clip-path="url(#round)">
-    <rect width="1200" height="320" fill="url(#bg)"/>
-    <!-- grid of field rows -->
-    <g stroke="#7ddc8a" stroke-opacity="0.06">
-      <path d="M0 260 L1200 200"/><path d="M0 285 L1200 225"/><path d="M0 310 L1200 250"/>
-      <path d="M0 335 L1200 275"/><path d="M0 360 L1200 300"/>
-    </g>
-    <!-- stars / spores -->
-    <g fill="#cfe9d2">
-      <circle class="tw" cx="80" cy="40" r="1.6"/><circle class="tw2" cx="210" cy="22" r="1.2"/>
-      <circle class="tw" cx="420" cy="36" r="1.4"/><circle class="tw2" cx="560" cy="18" r="1.1"/>
-      <circle class="tw" cx="700" cy="48" r="1.5"/><circle class="tw2" cx="780" cy="270" r="1.2"/>
-      <circle class="tw" cx="620" cy="290" r="1.3"/><circle class="tw2" cx="320" cy="300" r="1.1"/>
-      <circle class="tw" cx="1130" cy="40" r="1.4"/><circle class="tw2" cx="1160" cy="280" r="1.2"/>
-      <circle class="tw2" cx="40" cy="220" r="1.3"/><circle class="tw" cx="500" cy="250" r="1"/>
-    </g>
-    <!-- data flow line -->
-    <path class="flow" d="M40 292 C 300 250, 520 300, 760 262 S 1040 230, 1180 250" fill="none" stroke="#7ddc8a" stroke-opacity="0.5" stroke-width="1.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#CDBFA6" stroke-opacity=".35" stroke-width="1"/>
+  </pattern>
+  <style>
+    .serif{font-family:Georgia,'Times New Roman',serif} .sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif} .mono{font-family:Consolas,'Liberation Mono',Menlo,monospace}
+    
+    .draw{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 3.5s ease-out forwards}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    .dot{animation:fade 4s ease-in-out infinite}
+    .d2{animation-delay:.8s} .d3{animation-delay:1.6s} .d4{animation-delay:2.4s}
+    @keyframes fade{0%,100%{opacity:.35}50%{opacity:1}}
+    
+  </style>
+</defs>
+<rect x="1" y="1" width="1198" height="338" rx="14" fill="#F5EFE3" stroke="#2E1A24" stroke-opacity=".25" stroke-width="1.5"/>
+<rect x="1" y="1" width="1198" height="338" rx="14" fill="url(#grid)"/>
 
-    <!-- text -->
-    <text x="64" y="74" class="mono" font-size="15" fill="#7ddc8a">$ whoami</text>
-    <text x="64" y="128" class="sans" font-size="44" font-weight="800" fill="url(#title)">Luis Alberto Castillo Sanabria</text>
-    <text x="64" y="166" class="sans" font-size="17.5" fill="#e6efe7">Agronomic Engineer · M.Sc. Candidate in Plant Pathology @ Universidad Nacional de Colombia</text>
-    <text x="64" y="194" class="sans" font-size="15" fill="#a9c2ad">From the field to code: plant health, computer vision and mobile apps for agriculture</text>
-
-    <!-- chips -->
-    <g class="sans" font-size="13" font-weight="600">
-      <g transform="translate(64,222)"><rect width="154" height="28" rx="14" fill="#173a26" stroke="#7ddc8a" stroke-opacity=".6"/><circle cx="16" cy="14" r="4" fill="#7ddc8a"/><text x="28" y="19" fill="#d9f5dc">Plant Pathology</text></g>
-      <g transform="translate(228,222)"><rect width="154" height="28" rx="14" fill="#2b1834" stroke="#c38be0" stroke-opacity=".6"/><circle cx="16" cy="14" r="4" fill="#c38be0"/><text x="28" y="19" fill="#f0dcf9">Computer Vision</text></g>
-      <g transform="translate(392,222)"><rect width="123" height="28" rx="14" fill="#33290f" stroke="#f2c14e" stroke-opacity=".6"/><circle cx="16" cy="14" r="4" fill="#f2c14e"/><text x="28" y="19" fill="#fbecc4">Postharvest</text></g>
-      <g transform="translate(525,222)"><rect width="146" height="28" rx="14" fill="#0f2b33" stroke="#5cc8e0" stroke-opacity=".6"/><circle cx="16" cy="14" r="4" fill="#5cc8e0"/><text x="28" y="19" fill="#d3f1f8">Remote Sensing</text></g>
-      <g transform="translate(681,222)"><rect width="123" height="28" rx="14" fill="#1d2a12" stroke="#a4d65e" stroke-opacity=".6"/><circle cx="16" cy="14" r="4" fill="#a4d65e"/><text x="28" y="19" fill="#e7f5d2">Mobile Apps</text></g>
-    </g>
-
-    <!-- illustration: gulupa under a scanner -->
-    <g transform="translate(980,160)">
-      <circle r="130" fill="url(#glow)"/>
-      <!-- leaf -->
-      <path d="M-10 -78 C 30 -120, 90 -112, 100 -92 C 70 -70, 30 -62, -10 -78 Z" fill="#3f9b52"/>
-      <path d="M-10 -78 C 30 -88, 60 -94, 98 -93" stroke="#1f5a2d" stroke-width="2" fill="none"/>
-      <path d="M-4 -74 C -8 -84, -6 -92, 0 -100" stroke="#6b8f45" stroke-width="5" stroke-linecap="round" fill="none"/>
-      <!-- fruit -->
-      <circle r="72" fill="url(#fruit)"/>
-      <ellipse cx="-26" cy="-30" rx="18" ry="10" fill="#ffffff" opacity="0.18" transform="rotate(-30 -26 -30)"/>
-      <!-- lesions -->
-      <g fill="#c9a35a" opacity="0.85">
-        <circle cx="22" cy="18" r="7"/><circle cx="34" cy="8" r="4"/><circle cx="-20" cy="30" r="5"/>
-      </g>
-      <!-- detection boxes -->
-      <rect x="10" y="-2" width="34" height="32" fill="none" stroke="#f2c14e" stroke-width="2" class="pulse"/>
-      <text x="10" y="-7" class="mono" font-size="10" fill="#f2c14e">scab 0.91</text>
-      <rect x="-30" y="21" width="20" height="18" fill="none" stroke="#f2c14e" stroke-width="2" class="pulse"/>
-      <!-- frame corners -->
-      <g stroke="#7ddc8a" stroke-width="3" fill="none">
-        <path d="M-92 -62 v-22 h22"/><path d="M92 -62 v-22 h-22"/>
-        <path d="M-92 70 v22 h22"/><path d="M92 70 v22 h-22"/>
-      </g>
-      <!-- scan line -->
-      <g class="scan" transform="translate(0,0)">
-        <rect x="-92" y="-82" width="184" height="2" fill="#7ddc8a" opacity="0.85"/>
-        <rect x="-92" y="-96" width="184" height="14" fill="#7ddc8a" opacity="0.08"/>
-      </g>
-      <text x="-92" y="112" class="mono" font-size="11" fill="#a9c2ad">severity: 6.4 %  ·  scale 3/10</text>
-    </g>
-  </g>
+<text x="60" y="70" class="mono" font-size="13" letter-spacing="2.5" fill="#C2562B">FIELD NOTES · PLANT PATHOLOGY × DATA SCIENCE</text>
+<text x="60" y="132" class="serif" font-size="46" font-weight="700" fill="#6B2D5C">Luis Alberto</text>
+<text x="60" y="184" class="serif" font-size="46" font-weight="700" fill="#2E1A24">Castillo Sanabria</text>
+<path class="draw" d="M62 200 C 180 192, 330 206, 470 196" fill="none" stroke="#C2562B" stroke-width="3.5" stroke-linecap="round"/>
+<text x="60" y="236" class="sans" font-size="18" fill="#2E1A24">Agronomic Engineer · M.Sc. Candidate in Plant Pathology</text>
+<text x="60" y="262" class="sans" font-size="16" fill="#6E5F55">Universidad Nacional de Colombia · Bogotá</text>
+<text x="60" y="302" class="sans" font-size="14" font-weight="600" fill="#6B2D5C">Plant disease detection</text>
+<rect x="60" y="308" width="174" height="2.5" fill="#6B2D5C" opacity=".55"/>
+<text x="260" y="302" class="sans" font-size="14" font-weight="600" fill="#5E7A2E">Machine learning</text>
+<rect x="260" y="308" width="121" height="2.5" fill="#5E7A2E" opacity=".55"/>
+<text x="407" y="302" class="sans" font-size="14" font-weight="600" fill="#C2562B">Postharvest quality</text>
+<rect x="407" y="308" width="144" height="2.5" fill="#C2562B" opacity=".55"/>
+<text x="577" y="302" class="sans" font-size="14" font-weight="600" fill="#D49A2A">Remote sensing</text>
+<rect x="577" y="308" width="106" height="2.5" fill="#D49A2A" opacity=".55"/>
+<rect x="710" y="26" width="440" height="288" rx="10" fill="#EDE4D3" fill-opacity=".75" stroke="#2E1A24" stroke-opacity=".2"/>
+<path class="draw" d="M940 70 C 990 40,1040 70,1020 110 C 1005 140,1050 160,1075 140 C 1095 122,1078 100,1062 112" fill="none" stroke="#5E7A2E" stroke-width="2.2"/>
+<path d="M750 60 C 810 70,870 70,940 70" fill="none" stroke="#5E7A2E" stroke-width="4" stroke-linecap="round"/>
+<path d="M880 70 C 878 90,886 110,890 132" fill="none" stroke="#5E7A2E" stroke-width="3"/>
+<g transform="translate(790,66) rotate(200) scale(0.85)">
+  <path d="M0 0 C -6 -30,-40 -52,-52 -70 C -30 -66,-14 -58,-4 -46 C -6 -70,-2 -92,8 -106 C 16 -90,18 -70,14 -46 C 26 -58,42 -66,64 -68 C 52 -50,20 -28,0 0 Z"
+        fill="#5E7A2E" fill-opacity=".88" stroke="#2E1A24" stroke-opacity=".55" stroke-width="1.4"/>
+  <path d="M0 0 L8 -100 M2 -30 L-46 -66 M4 -30 L58 -64" stroke="#F5EFE3" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+</g>
+<g transform="translate(930,72) rotate(160) scale(0.6)">
+  <path d="M0 0 C -6 -30,-40 -52,-52 -70 C -30 -66,-14 -58,-4 -46 C -6 -70,-2 -92,8 -106 C 16 -90,18 -70,14 -46 C 26 -58,42 -66,64 -68 C 52 -50,20 -28,0 0 Z"
+        fill="#7A9440" fill-opacity=".88" stroke="#2E1A24" stroke-opacity=".55" stroke-width="1.4"/>
+  <path d="M0 0 L8 -100 M2 -30 L-46 -66 M4 -30 L58 -64" stroke="#F5EFE3" stroke-opacity=".7" stroke-width="1.3" fill="none"/>
+</g>
+<circle cx="890" cy="195" r="66" fill="#6B2D5C" stroke="#2E1A24" stroke-width="1.6"/>
+<path d="M848 169 C 854 145,874 135,892 133" fill="none" stroke="#F5EFE3" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/>
+<circle cx="918" cy="213" r="9" fill="#D49A2A" fill-opacity=".85" stroke="#2E1A24" stroke-opacity=".4"/>
+<circle cx="934" cy="197" r="5" fill="#D49A2A" fill-opacity=".85" stroke="#2E1A24" stroke-opacity=".4"/>
+<circle cx="870" cy="227" r="6" fill="#D49A2A" fill-opacity=".85" stroke="#2E1A24" stroke-opacity=".4"/>
+<circle cx="906" cy="235" r="4" fill="#D49A2A" fill-opacity=".85" stroke="#2E1A24" stroke-opacity=".4"/>
+<path d="M927 213 L1010 245 L1100 245" fill="none" stroke="#2E1A24" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="1018" y="239" class="mono" font-size="11" fill="#2E1A24">lesion · 6.4 %</text>
+<circle class="dot d1" cx="1030" cy="165" r="4" fill="#5E7A2E"/>
+<circle class="dot d2" cx="1042" cy="173" r="4" fill="#5E7A2E"/>
+<circle class="dot d3" cx="1024" cy="179" r="4" fill="#5E7A2E"/>
+<circle class="dot d4" cx="1068" cy="145" r="4" fill="#C2562B"/>
+<circle class="dot d1" cx="1080" cy="155" r="4" fill="#C2562B"/>
+<circle class="dot d2" cx="1072" cy="135" r="4" fill="#C2562B"/>
+<circle class="dot d3" cx="1100" cy="177" r="4" fill="#D49A2A"/>
+<circle class="dot d4" cx="1110" cy="187" r="4" fill="#D49A2A"/>
+<circle class="dot d1" cx="1096" cy="191" r="4" fill="#D49A2A"/>
+<text x="724" y="300" class="serif" font-size="13" font-style="italic" fill="#6E5F55">Fig. 1 — Passiflora edulis f. edulis: from field sample to data</text>
 </svg>
